@@ -19,4 +19,28 @@
     2. Setup a basic express server
     3. npm start
     4. Visit localhost
+
+---
+
+## Folder Structure
+
+    my-express-app/
+    |
+    |-----app.js                  # Entry point
+    |-----package.json            # Project dependencies
+    |-----package-lock.json       # Lock file for dependencies
+    |-----routes/                 # Route definitions
+    |   |-----index.js            # Example route file
+    |-----controllers/            # Logic for handling requests
+    |   |-----homeController.js   # Example controller
+    |-----middlewares/            # Custom middleware
+    |   |-----logger.js           # Example middleware
+    |-----.env                    # Environment variables
+
+### Setting up an Express server involves
+
+    - Installing Node.js and Express
+    - Creating a basic server with app.js
+    - Organizing your app into modular folders (routes, controllers, middleware)
+    - Adding middleware for tasks like logging
     
